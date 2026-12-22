@@ -1,0 +1,32 @@
+Funktion;Antal;Val eller krav;Mått mm;Montage;Status
+Hjulmotor;2;Pololu 25D HP 12 V 48 CPR 47:1 eller 34:1;Ø25 × 66,45 plus 12,5 axel;36 med M3 c/c 17 och 2,5 ingrepp;Val öppet
+Motordrivare;2;Pololu DRV8874 #4035;17,78 × 15,24 × 1,02 kretskort;2 × 7 stift delning 2,54 radavstånd 12,70;Måttmodell med separat adapter
+Adapter;2;FR4 genompläterad;27,94 × 24 × 1,6;34 på 2 × M2×14 med 5,6 distanser per sida;Hålbild utan kopparmönster
+Hjul;2;R36 gummiprofil och fälg;Ø100 spårvidd 180;Dack-R36 och 48;Däcksblandning öppen
+Hjullager;4;6806 för tätat utförande;30 × 42 × 7;2 per lagerhus;Låsning och passning öppna
+Medbringare;2;Bearbetad aluminium;38 med D4 och NV12 till 39 med NV12,25;Låsskruv M3×4;Provisorisk gränsyta
+Höftservo;2;MG996R 6 V;40,7 × 20 × 36,3 utan fläns;49 × 10 hålbild och M3×14;Stoppmoment är inget kontinuerligt värde
+Yttre drevstöd;2;688ZZ;8 × 16 × 5;I 02;Spel och låsning öppna
+Höftväxel;2;Modul 1 tryckvinkel 20° 22/62;42 axelavstånd 6 bredd;05, 51, 07–09 kort axel med plan;Faktisk 25T-insats behövs
+Främre stag;2;Klar polykarbonat;114,25 mellan hål 4 tjock;54-Stag;Skaftskruvar och bussningar kräver passningsval
+Styrenhet;1;Espressif ESP32-S3-DevKitC-1 44 stift;64 × 25,9 plus 6 antenn;Två hylslister på 32;Kontrollera kortrevision och USB
+Servokort;1;Adafruit PCA9685 #815 rev C;62,23 × 25,4;4 × M2×12 distanser 5 c/c 55,88 × 19,05;8 kontakter reserverade
+IMU;1;ICM-42688-P tetra-aero-layout;19,05 × 12,70;33 styv fot med tunn limfog;Förenklad
+Batteri;1;Färdigt skyddat 3S1P 18650 med BMS;Max 80 × 39,6 × 37;Mitt-Badd två band och sidostöd;Packmått och strömklass öppna
+Servoregulator;1;Hobbywing UBEC 10 A 2–6S inställd på 6 V;36 × 24 × 13 modell;Två band på hylla;Mått och märkström ska verifieras
+Logikregulator;1;Pololu D24V50F5 5 V;Kort 17,8 × 20,32 på 36 × 22;Isolerad bärare med band;Höjder och last antagna
+Säkring;1;DC-säkring med hållare;16 × 20 × 16;På isolerande fot;Storlek och märkdata öppna
+Huvudbrytare;1;DC dimensionerad för total last;16 × 19 × 17;På isolerande fot;Extern åtkomst och märkdata öppna
+Nivåanpassning;2;2 kanaler per givare för 3,3 V logik;Kräver plats i adapter eller på kabel;Ej separat modellerad;Anpassas efter verklig givare
+Hyllsats;1;32 med fyra distanser;77,9 × 132 × 2,4;4 × M3×60 med 49,6 stolpar;Mutteråtkomst kontrolleras vid montering
+Vingdrift;2;SG90 referens med 15 mm arm;22,8 × 12,2 × 22,8 hus på 44/45;2 × M2,5×10 per vagga och 2 flänsskruvar;Ändleder öppna och separat 5 V föreslås
+Vingaxlar;2;Stål D-profil;Ø4 × 28,6;01-lager med 03-Vingfaste och 04-Arm;Kontrollera axialstopp
+Lucka;1;40 och 46 på två bakstolpar;4 × Ø6 × 2 magneter;Motstående par med 0,25 luftgap;Förslutningskraft okänd
+Huvud och hals;1;Befintlig mekanism 140 g;Skalle 140 hals 60 × 50 × 165;12-Kil 29°;Bas och övre led kräver individuell anpassning
+Excenter;2;52 NV6,68 och 53 stödbricka;Ø16,30 offset 3;51 drev NV6,60 med 18 M3×20;Kontrollera fas och gänga
+07 Kuggsektor;2;Al 7075-T6;6,00 och plan 6,520;Inre nav på 08;Ingår i höftväxeln
+08 Kortaxel;2;Ti-6Al-4V;33,65 lång och plan 6,510;Egen axel per höft;Ersätter V-08-Axel från M30
+09 Lårarm;2;Al 7075-T6;7,00 och plan 6,520;Yttre nav på 08;Ingår i höftväxeln
+13 Glidbussning;4;Lagerpolymer;10,05 / 8,045 × 8 monterad;Två per sidostycke 02;Pressmått och produkt öppna
+14 Tryckbricka;4;POM;12 / 8,2 × 0,95;Mellan nav och 02;Tjocklek sorterad
+15 Axelskruv;4;Stål M3 × 8;Skalle 10,8 × 2 insex 2 djup 1,2;Två per kortaxel;Specialdel kontrollera förspänning och låsning

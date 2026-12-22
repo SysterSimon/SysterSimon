@@ -1,0 +1,20 @@
+# Kråkan M45 • Fästband för båda vingarna
+
+Mappen Vinge är en fristående återgivning av användarens referens från M44. Krakan-M45.blend är den separata arbetsmodellen med justerade fjädrar och fästband. Rörelsesekvensen följer M44.
+
+## Mönster
+
+Använd Bandmall-A3.pdf i 100 % för placering och kaplista. Bandens fästytor på stommen är 6 × 3 mm med två tvärsömmar vid ±1,8 mm från mitten. Lägg andra änden mot fjäderns undersida 8 mm längs skaftet. Startmåttet räknas från den orange punkten på fjädermallen. Överlappningen är förskjuten på en del fjädrar så att banden kan gå fria. Råmåtten inkluderar 4 mm för justering. Totalt går det åt 2,953 m till vänster och 2,975 m till höger före spill. Håll snörningen åtkomlig. Orientera höger tygdel med insidan uppåt när du för över markeringarna och sy banden på utsidan. Lägg till 5 mm sömsmån för tygstommen. Se tidigare M35 för rör och hållare. DXF anger markeringar i mm.
+
+## Beräkning
+
+Här är 11 vänstra och 12 högra fjäderrötter utanför tygkonturen i sidovy. Alla 198 har fått separata fästytor. Placeringarna i Data/Band.csv och de modellerade bandytorna är konstruktionsförslag. Det återstår att kontrollera tygveck, styvhet, glidning, sömhållfasthet och fritt hängande fjädrar. Ingen styvhet i textilen antas i beräkningen av rörets egen nedböjning. Bandens kontakt med fjäderlagren är inte simulerad. Fjädrarna överlappar och kan gå in i varandra.
+
+Data/Ytspel.csv avser idealiserade fjäderytor i förhållande till tyg, hållare, snören och rör. Avstånd mellan banden har kontrollerats på tunna ytor utan verklig tjocklek. Minsta beräknade spel för ett band mot röret är cirka 0,31 mm. Banden och tillhörande vingdelar följer samma stela led. Avstånden är inte en garanti för frigång med verkliga material. Stjärt- och hjulspel från M44 behöver kontrolleras på nytt för den omformade vingen.
+
+Data/Vikt.csv använder M35:s balkmodell samt M40:s viktkalkyl korrigerad för kåpor i M43. Vid 35 g/m² fjädertyg och 0,30 g/m band blir vingarnas beräknade massa 17,9 respektive 18,1 g och rörets vertikala nedböjning cirka 1,1 mm. Anslutningarna antas styva. Totalen cirka 2357 g bygger på flera antagna delvikter. Motorvalet är öppet. Inga fysiska prov har gjorts.
+## Underlag och rättigheter
+Kortens huvudmått och hålbilder utgår från [Espressifs fotavtryck](https://github.com/espressif/kicad-libraries/blob/main/footprints/Espressif.pretty/ESP32-S3-DevKitC.kicad_mod), Adafruits [PCA9685 rev C](https://github.com/adafruit/Adafruit-16-Channel-PWM-Servo-Driver-PCB) samt [tetra-aeros ICM-42688-P](https://github.com/tetra-aero/ICM-42688-P_breakout). Den sistnämnda är en särskild kortlayout. Komponenthöjder och kabellängder är antaganden. För motorn används en [sekundär jämförelsetabell](https://github.com/sdfgeoff/mini-gearmotor-sizing-website/blob/master/src/utils/motors/25d/hp-12v.ts). Tillverkardata för aktuell motor med givare saknas.
+
+Krakan-M32/Grundmodell/Kallor.json anger de arkiverade CAD-referenserna och motormåttritningen som användes för Ø25-motorn och DRV8874. Kontrollera [drivkortets aktuella version](https://www.pololu.com/product/4035) och [TI:s kretsdata](https://www.ti.com/product/DRV8874) vid komponentval. Äldre referensmaterial till vingmönstret har en licensfil i Krakan-M32/Grundmodell.
+Ledmått och servomontage är omarbetade från [Robot Axis V1 av Axioma_Robotics](https://www.thingiverse.com/thing:5334670), [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Den uppladdade materiallistan anger två MG996R. Servohuset är en uppskattad måttmodell. Inget datablad för exemplaret har verifierats. Fågelns proportioner har studerats i användarens [Armored War Raven av Pigcraft](https://sketchfab.com/3d-models/armored-war-raven-dark-fantasy-creature-8d423aa65337450c98dc7047e6d10879), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Helmodellen har egna fjädrar, huvud och vingar utan rustning. Äldre dolda kroppsdelar bygger på användarens Common Raven, Kruk.obj. Kontrollera dess licens och upphovsperson före spridning.

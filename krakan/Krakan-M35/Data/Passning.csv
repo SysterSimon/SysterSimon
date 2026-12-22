@@ -1,0 +1,27 @@
+Del;Motpart;mm3;Spel mm
+V-63-Hallare;R-Del-04;0.0;5.12
+V-63-Hallare;R-Del-06;0.0;0.92
+V-63-Hallare;R-Del-08;0.0;0.92
+V-63-Hallare;R-Del-10;0.0;25.52
+V-63-Hallare;V-61-Lapp;0.0;0.27
+V-64-Ror;R-Del-04;0.0;7.05
+V-64-Ror;R-Del-06;0.0;2.85
+V-64-Ror;R-Del-08;0.0;2.84757
+V-64-Ror;R-Del-10;0.0;27.45
+V-64-Ror;V-61-Lapp;0.0;2.2
+V-64-Ror;V-63-Hallare;0.0;0.0
+V-65-SnoreA;R-Del-04;0.0;0.94833
+V-65-SnoreA;R-Del-06;0.0;3.86117
+V-65-SnoreA;R-Del-08;0.0;0.45
+V-65-SnoreA;R-Del-10;0.0;19.80385
+V-65-SnoreA;V-61-Lapp;0.0;0.5
+V-65-SnoreA;V-63-Hallare;0.0;0.04854
+V-65-SnoreA;V-64-Ror;0.0;2.16011
+V-65-SnoreB;R-Del-04;0.0;0.94833
+V-65-SnoreB;R-Del-06;0.0;3.86117
+V-65-SnoreB;R-Del-08;0.0;0.45
+V-65-SnoreB;R-Del-10;0.0;19.80385
+V-65-SnoreB;V-61-Lapp;0.0;0.5
+V-65-SnoreB;V-63-Hallare;0.0;0.04854
+V-65-SnoreB;V-64-Ror;0.0;2.16011
+V-65-SnoreB;V-65-SnoreA;0.0;6.6

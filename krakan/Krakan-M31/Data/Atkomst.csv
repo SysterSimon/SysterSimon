@@ -1,0 +1,19 @@
+Sida;0 inre 1 yttre;Prov;Del;Överlapp mm3;Avstånd mm
+V;0;Nyckel;K-V-02-Sida;0.0;9.8058
+V;0;Nyckel;K-V-07-Sektor;0.0;2.8355
+V;0;Nyckel;Q-HjulV;0.0;65.1149
+V;0;Nyckel;Q-HjulH;0.0;67.214
+V;0;Uttag;K-V-02-Sida;0.0;9.05
+V;0;Uttag;K-V-07-Sektor;0.0;2.0
+V;0;Uttag;Q-HjulV;0.0;61.3239
+V;1;Nyckel;K-V-09-Lar;0.0;2.8355
+V;1;Uttag;K-V-09-Lar;0.0;2.0
+H;0;Nyckel;K-H-02-Sida;0.0;9.8058
+H;0;Nyckel;K-H-07-Sektor;0.0;2.8355
+H;0;Nyckel;Q-HjulV;0.0;67.4016
+H;0;Nyckel;Q-HjulH;0.0;64.92
+H;0;Uttag;K-H-02-Sida;0.0;9.05
+H;0;Uttag;K-H-07-Sektor;0.0;2.0
+H;0;Uttag;Q-HjulH;0.0;61.1318
+H;1;Nyckel;K-H-09-Lar;0.0;2.8355
+H;1;Uttag;K-H-09-Lar;0.0;2.0

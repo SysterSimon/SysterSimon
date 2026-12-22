@@ -1,0 +1,20 @@
+15 Vinge V • mellanlager 6.0161 -5.2 7.8893 9.5454
+15 Vinge V • pennor 5.0095 -5.2 8.7827 13.1075
+15 Vinge V • skulderfjädrar 3.7684 5.2 4.691 3.7684
+15 Vinge V • slagpennor 2.0964 -5.2 6.9861 11.2855
+15 Vinge V • täckfjädrar 5.3557 -5.2 5.8514 5.6148
+29 Fan Vinge V • mellanlager 6.086 -5.2 7.9557 9.6167
+29 Fan Vinge V • pennor 5.1635 -5.2 8.7946 13.2578
+29 Fan Vinge V • skulderfjädrar 3.7026 5.2 4.766 3.7026
+29 Fan Vinge V • slagpennor 2.3199 -5.2 7.082 11.4424
+29 Fan Vinge V • täckfjädrar 5.4266 -5.2 5.9345 5.5787
+15 Vinge H • mellanlager 5.5379 -5.2 7.5265 9.4104
+15 Vinge H • pennor 5.2466 -5.2 9.3292 13.4926
+15 Vinge H • skulderfjädrar 2.7425 5.2 4.6043 2.7425
+15 Vinge H • slagpennor 2.1279 -5.2 6.958 11.4183
+15 Vinge H • täckfjädrar 4.9994 5.2 5.316 4.9994
+29 Fan Vinge H • mellanlager 5.6175 -5.2 7.6074 9.5177
+29 Fan Vinge H • pennor 5.3172 -5.2 9.4048 13.6708
+29 Fan Vinge H • skulderfjädrar 2.8142 5.2 4.4971 2.8142
+29 Fan Vinge H • slagpennor 2.1634 -5.2 7.0501 11.5127
+29 Fan Vinge H • täckfjädrar 5.0582 5.2 5.7419 5.0582

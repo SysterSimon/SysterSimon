@@ -1,0 +1,53 @@
+Fall;Växel;Riktning;Gräns grad;Orsak nästa;Gräns 150mm grad;Orsak nästa;10 grader;Maxutslag 10 grader mm
+Bas;34;1;22.0;Ej åter;14.0;150 mm;OK;89.2
+Bas;34;-1;22.0;Ej åter;14.0;150 mm;OK;89.2
+Bas;47;1;18.5;Ej åter;14.0;150 mm;OK;88.8
+Bas;47;-1;18.5;Ej åter;14.0;150 mm;OK;88.8
+Lägre grepp;34;1;6.0;Grepp;6.0;Grepp;Grepp;89.2
+Lägre grepp;34;-1;6.0;Grepp;6.0;Grepp;Grepp;89.2
+Lägre grepp;47;1;6.0;Grepp;6.0;Grepp;Grepp;88.8
+Lägre grepp;47;-1;6.0;Grepp;6.0;Grepp;Grepp;88.8
+Mellangrepp;34;1;14.5;Grepp;14.0;150 mm;OK;89.2
+Mellangrepp;34;-1;14.5;Grepp;14.0;150 mm;OK;89.2
+Mellangrepp;47;1;15.5;Grepp;14.0;150 mm;OK;88.8
+Mellangrepp;47;-1;15.5;Grepp;14.0;150 mm;OK;88.8
+24 ms;34;1;20.5;Ej åter;13.5;150 mm;OK;93.8
+24 ms;34;-1;20.5;Ej åter;13.5;150 mm;OK;93.8
+24 ms;47;1;17.5;Ej åter;13.0;150 mm;OK;94.0
+24 ms;47;-1;17.5;Ej åter;13.0;150 mm;OK;94.0
+40 ms;34;1;19.0;Stjärt;12.5;150 mm;OK;101.7
+40 ms;34;-1;19.0;Grepp;12.5;150 mm;OK;101.7
+40 ms;47;1;15.5;Ej åter;12.0;150 mm;OK;103.8
+40 ms;47;-1;15.5;Ej åter;12.0;150 mm;OK;103.8
+52 ms;34;1;17.0;Stjärt;11.0;150 mm;OK;118.9
+52 ms;34;-1;17.0;Fall;11.0;150 mm;OK;118.9
+52 ms;47;1;3.0;Ej åter;3.0;Ej åter;Ej åter;121.3
+52 ms;47;-1;3.0;Ej åter;3.0;Ej åter;Ej åter;121.3
+Lätt rotor;34;1;18.0;Grepp;15.0;150 mm;OK;84.2
+Lätt rotor;34;-1;18.0;Grepp;15.0;150 mm;OK;84.2
+Lätt rotor;47;1;12.5;Grepp;12.5;Grepp;OK;82.5
+Lätt rotor;47;-1;12.5;Grepp;12.5;Grepp;OK;82.5
+Tung rotor;34;1;19.5;Stjärt;12.5;150 mm;OK;102.8
+Tung rotor;34;-1;19.5;Fall;12.5;150 mm;OK;102.8
+Tung rotor;47;1;16.0;Ej åter;12.0;150 mm;OK;106.9
+Tung rotor;47;-1;16.0;Ej åter;12.0;150 mm;OK;106.9
+Högre spänning;34;1;24.0;Ej åter;14.0;150 mm;OK;89.2
+Högre spänning;34;-1;23.5;Stjärt;14.0;150 mm;OK;89.2
+Högre spänning;47;1;20.0;Ej åter;14.0;150 mm;OK;88.8
+Högre spänning;47;-1;20.0;Ej åter;14.0;150 mm;OK;88.8
+Mindre ström;34;1;19.0;Stjärt;12.5;150 mm;OK;101.0
+Mindre ström;34;-1;19.0;Fall;12.5;150 mm;OK;101.0
+Mindre ström;47;1;16.5;Ej åter;12.5;150 mm;OK;99.5
+Mindre ström;47;-1;16.5;Ej åter;12.5;150 mm;OK;99.5
+Mellanläge;34;1;21.5;Stjärt;15.0;150 mm;OK;80.1
+Mellanläge;34;-1;16.0;Stjärt;15.0;150 mm;OK;80.1
+Mellanläge;47;1;18.0;Ej åter;15.0;150 mm;OK;79.7
+Mellanläge;47;-1;16.0;Stjärt;15.0;150 mm;OK;79.7
+Lågt läge;34;1;17.5;Stjärt;16.0;150 mm;OK;72.9
+Lågt läge;34;-1;9.0;Stjärt;9.0;Stjärt;Stjärt;nan
+Lågt läge;47;1;17.0;Stjärt;16.0;150 mm;OK;72.4
+Lågt läge;47;-1;9.0;Stjärt;9.0;Stjärt;Stjärt;nan
+Kombination;34;1;13.0;Stjärt;10.0;150 mm;OK;142.0
+Kombination;34;-1;13.0;Fall;10.0;150 mm;OK;142.0
+Kombination;47;1;12.5;Stjärt;10.0;150 mm;OK;148.8
+Kombination;47;-1;12.5;Fall;10.0;150 mm;OK;148.8

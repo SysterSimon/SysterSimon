@@ -1,0 +1,20 @@
+Bana;Spel;Del;Kabelspel;Till;Andra spel;Del 2;Tredje spel;Del 3
+Batteri;2.1609;E-Paket;15;-;2.5487;E-Sakring;4.0609;E-BMS-Lod
+Sakring;1.8924;E-Sakring;4.0294;Batteri;1.9252;E-Brytare;3.5127;E-Stolpe0
+BEC;1.0697;E-32-Hylla;1.7041;Sakring;2.7472;E-BEC-6V;4.2469;E-Brytare
+Buck;1.0625;E-32-Hylla;1.6273;Sakring;1.9778;E-Stolpe0;2.3675;R-Del-02
+IMU;2.0468;E-32-Hylla;14.7617;Batteri;4.2614;E-IMU-Stift1;4.3036;E-Paket
+Hals;4.49;N-Halsvolym;13.1562;IMU;8.9193;R-Del-00;9.8366;E-PCA-Stift2
+PCA;1.2122;E-32-Hylla;1.934;IMU;2.0197;E-PCA-I2C1;5.648;E-PCA-9685
+Logik;1.2699;E-32-Hylla;3.5048;Buck;1.8114;E-Buck-5V-Band0;2.4026;E-PCA-Kondensator
+Servo6V;1.3865;E-PCA-Kondensator;1.6491;BEC;1.6153;E-PCA-Plint;2.1044;E-BEC-6V
+VingeV;2.1511;W-V-SG90-REF;1.2151;Hals;2.1709;R-Del-00;6.7581;W-V-Vagga
+HjulmatningV;1.3877;E-ESP-Stift1;1.4303;Sakring;1.6441;E-PCA-Skruv0;1.8864;E-V-DRV8874
+StyrningV;1.204;E-V-DRV8874;1.5681;IMU;1.8521;E-PCA-Skruv2;2.0783;E-V-List0
+HoftV;1.4949;E-10-Platta;1.6758;Servo6V;1.8434;K-V-22-Kabel;4.249;40-Rygglucka
+HjulV;2.3493;E-V-FR4;1.7709;HjulmatningV;2.6623;V-15-Motorhatt;2.8959;E-V-DRV8874
+VingeH;1.9538;W-H-SG90-REF;1.3491;Hals;2.0377;R-Del-01;6.7474;W-H-Vagga
+HjulmatningH;1.5626;E-H-DRV8874;1.1186;Sakring;1.8719;E-Brytare;2.5826;E-H-List0
+StyrningH;1.0687;E-H-DRV8874;1.7424;StyrningV;1.8806;E-H-List1;3.4097;E-Paket
+HoftH;1.5408;E-10-Platta;1.6268;VingeV;1.5457;K-H-22-Kabel;3.1688;B-24-Buk
+HjulH;2.3609;E-H-FR4;2.3593;HjulmatningH;2.6718;H-15-Motorhatt;2.7478;E-H-DRV8874

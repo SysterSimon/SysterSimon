@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 210 297">
+<rect width="210" height="297" fill="white"/>
+<g font-family="DejaVu Sans" fill="#192f41">
+<text x="12" y="16" font-size="3.4" font-weight="bold" letter-spacing=".8" fill="#20777c">KRÅKAN    /    M17     •     PROFILPROV</text>
+<text x="12" y="28" font-size="7.5" font-weight="bold">Halsens lutning</text>
+<text x="12" y="37" font-size="3.6">Sida   ·   A4 i verklig storlek   ·   Enhet mm   ·   Näbb åt höger</text>
+<g fill="none" stroke="#8598a2" stroke-width=".28">
+<path d="M55 47V228.165" stroke-dasharray="2,1.4"/>
+<path d="M23 228.165 H89v4H23z" fill="#dae4ea"/>
+<path d="M32.7 228.165V198.64L79.15 224.39V228.165Z" fill="#ffdeb4" stroke="#bf580c"/>
+<polygon points="33.1345,198.8798 76.8655,223.1202 156.8591,78.8080 113.1281,54.5675" fill="#ebf6f7" stroke="#11676f" stroke-width=".4"/>
+<path d="M55 211L140.8113,56.1923" stroke="#177f87" stroke-dasharray="3,1.6"/>
+<path d="M55 144A67 67 0 0 1 87.4822,152.4005" stroke="#192f41" stroke-width=".5"/>
+<path d="M110.7040,58.9406 L154.4350,83.1811M115.5521,50.1944 L159.2831,74.4349" stroke="#177f87" stroke-dasharray="1,.6"/>
+<path d="M131.4951,64.7485 L138.4921,68.6270 M136.9328,63.1893 L133.0543,70.1862" stroke="#be560b" stroke-width=".6"/>
+<path d="M134.9936,66.6877 L151 50H191" stroke="#be560b"/>
+<path d="M92.3794,195.1324 L125 199H191"/>
+</g>
+<text x="62" y="139" font-size="6" font-weight="bold">29°</text>
+<text x="151" y="47" fill="#be560b" font-size="3.7" font-weight="bold">Övre nackled</text>
+<text x="85" y="125" transform="rotate(-61 85 125)" font-size="4" font-weight="bold">165 mm</text>
+<g font-size="3.6">
+<text x="15" y="52">Lodlinje vid</text><text x="15" y="58">vågrät platta</text>
+<text x="125" y="196">50 mm djup</text>
+<text x="125" y="205">60 mm bredd in i bilden</text>
+<text x="102" y="222">Orange yta visar kilens lutning.</text>
+<text x="102" y="229">Mät från basens mitt till leden.</text>
+<text x="12" y="247">Skriv ut i 100 % utan sidpassning. Kontrollera linjen nedan med en linjal.</text>
+<text x="12" y="255">De streckade tvärlinjerna visar 160 och 170 mm. Prova ledens viloläge</text>
+<text x="12" y="262">utan ström, med stöd för skallen. Undvik att belasta servonas ändlägen.</text>
+</g>
+<path d="M12 273v6m0 -3h100m0 -3v6" stroke="#1b3645" stroke-width=".45" fill="none"/>
+<text x="119" y="277.5" font-size="4" font-weight="bold">100 mm kontrollmått</text></g></svg>

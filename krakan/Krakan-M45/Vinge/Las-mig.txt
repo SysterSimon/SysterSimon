@@ -1,0 +1,19 @@
+KRÅKAN    /    VÄNSTER VINGE    /    REFERENSVY M44
+
+Korpvinge.png är en ny rendering från samma vinkel i 1600 × 866.
+Korpvinge-2x.png är en separat rendering med 3200 × 1732 bildpunkter.
+Korpvinge-vinkel.png visar samma geometri i en annan vinkel.
+
+Öppna Korpvinge.blend i Blender 4.3 eller senare. F12 renderar den
+ursprungliga vyn med dubbla upplösningen. PNG-bilderna har dessutom
+brusreducerats med Open Image Denoise. Tryck på 0 på det numeriska
+tangentbordet för att lämna kameravyn. 3D-markören står vid leden.
+Studion är dold i arbetsvyn men aktiv vid rendering.
+
+Korpvinge.glb innehåller enbart modellen. Den har samma geometri med
+förenklade material. Färg och glans beror på visningsprogrammets ljus.
+
+Avstånd från ledcentrum till yttersta fjäderdetalj är cirka 332,7 mm.
+Avstånd från ledcentrum till tygspets är 294,2 mm.
+De tunna ytorna visar den visuella modellen före ändringarna i M45.
+Avsedd för visualisering. Utskrift som en enda solid kräver omarbetning.

@@ -1,0 +1,375 @@
+Del;Gram;Viktgrund;Tidigare notering
+L_01-Mellanfot;18.75769921892007;Geometri och materialdensitet;M39 PETG
+L_05-Lasring;2.8078452902149054;Geometri och materialdensitet;M32
+L_07-Dack;34.83791749349672;Tidigare modellvärden;R36
+L_08-Lager0;12.100000000000001;Schabloner för köpdelar;M32 schablon 22 g
+L_08-Lager1;12.100000000000001;Schabloner för köpdelar;M32 schablon 22 g
+L_09-Bult0;1.0936036;Geometri och materialdensitet;Densitet 7.85
+L_09-Bult1;1.0936036;Geometri och materialdensitet;Densitet 7.85
+L_09-Bult2;1.0936035;Geometri och materialdensitet;Densitet 7.85
+L_09-Bult3;1.0936036;Geometri och materialdensitet;Densitet 7.85
+L_12-Lasskruv0;0.1807685;Geometri och materialdensitet;Densitet 7.85
+L_12-Lasskruv1;0.1807685;Geometri och materialdensitet;Densitet 7.85
+L_12-Lasskruv2;0.1807685;Geometri och materialdensitet;Densitet 7.85
+L_13-Hjulbult0;1.8702354;Geometri och materialdensitet;Densitet 7.85
+L_13-Hjulbult1;1.8702355;Geometri och materialdensitet;Densitet 7.85
+L_13-Hjulbult2;1.8702354;Geometri och materialdensitet;Densitet 7.85
+L_13-Hjulbult3;1.8702357;Geometri och materialdensitet;Densitet 7.85
+L_14-Hjulmutter0;0.6006996;Geometri och materialdensitet;Densitet 7.85
+L_14-Hjulmutter1;0.600699;Geometri och materialdensitet;Densitet 7.85
+L_14-Hjulmutter2;0.6006993;Geometri och materialdensitet;Densitet 7.85
+L_14-Hjulmutter3;0.6006984;Geometri och materialdensitet;Densitet 7.85
+L_16-Navskal;12.6419404;Geometri och materialdensitet;Densitet 1.2
+L_18-Innerskydd;15.0831118;Geometri och materialdensitet;Densitet 1.2
+R_01-Mellanfot;18.75769921892007;Geometri och materialdensitet;M39 PETG
+R_05-Lasring;2.8078452902149054;Geometri och materialdensitet;M32
+R_07-Dack;34.83791749349672;Tidigare modellvärden;R36
+R_08-Lager0;12.100000000000001;Schabloner för köpdelar;M32 schablon 22 g
+R_08-Lager1;12.100000000000001;Schabloner för köpdelar;M32 schablon 22 g
+R_09-Bult0;1.0936036;Geometri och materialdensitet;Densitet 7.85
+R_09-Bult1;1.0936036;Geometri och materialdensitet;Densitet 7.85
+R_09-Bult2;1.0936035;Geometri och materialdensitet;Densitet 7.85
+R_09-Bult3;1.0936036;Geometri och materialdensitet;Densitet 7.85
+R_12-Lasskruv0;0.1807685;Geometri och materialdensitet;Densitet 7.85
+R_12-Lasskruv1;0.1807685;Geometri och materialdensitet;Densitet 7.85
+R_12-Lasskruv2;0.1807685;Geometri och materialdensitet;Densitet 7.85
+R_13-Hjulbult0;1.8702354;Geometri och materialdensitet;Densitet 7.85
+R_13-Hjulbult1;1.8702355;Geometri och materialdensitet;Densitet 7.85
+R_13-Hjulbult2;1.8702354;Geometri och materialdensitet;Densitet 7.85
+R_13-Hjulbult3;1.8702357;Geometri och materialdensitet;Densitet 7.85
+R_14-Hjulmutter0;0.6006996;Geometri och materialdensitet;Densitet 7.85
+R_14-Hjulmutter1;0.600699;Geometri och materialdensitet;Densitet 7.85
+R_14-Hjulmutter2;0.6006993;Geometri och materialdensitet;Densitet 7.85
+R_14-Hjulmutter3;0.6006984;Geometri och materialdensitet;Densitet 7.85
+R_16-Navskal;12.6419404;Geometri och materialdensitet;Densitet 1.2
+R_18-Innerskydd;15.0831118;Geometri och materialdensitet;Densitet 1.2
+10 Buk;52.1775424;Dräkt, buk och övriga uppskattningar;Tidigare bukdel används som viktmall
+08 S02-Vanster0;0.7942319;Tidigare modellvärden;M08
+08 N02-Vanster0;0.3603844;Tidigare modellvärden;M08
+08 S02-Vanster1;0.7942319;Tidigare modellvärden;M08
+08 N02-Vanster1;0.3603844;Tidigare modellvärden;M08
+08 S03-Hoger0;0.7942319;Tidigare modellvärden;M08
+08 N03-Hoger0;0.3603844;Tidigare modellvärden;M08
+08 S03-Hoger1;0.7942319;Tidigare modellvärden;M08
+08 N03-Hoger1;0.3603844;Tidigare modellvärden;M08
+08 21-Buk;4.6870483;Dräkt, buk och övriga uppskattningar;Tidigare bukdel används som viktmall
+08 S11;0.982915;Tidigare modellvärden;M08
+08 N11;0.3603844;Tidigare modellvärden;M08
+08 M21;1.7980709;Tidigare modellvärden;M08
+08 W21;0.9748075;Tidigare modellvärden;M08
+08 22-Buk;4.6871434;Dräkt, buk och övriga uppskattningar;Tidigare bukdel används som viktmall
+08 S12;0.982915;Tidigare modellvärden;M08
+08 N12;0.3603844;Tidigare modellvärden;M08
+08 M22;1.7980709;Tidigare modellvärden;M08
+08 W22;0.9748075;Tidigare modellvärden;M08
+08 23-Buk;4.6676799;Dräkt, buk och övriga uppskattningar;Tidigare bukdel används som viktmall
+08 S13;0.982915;Tidigare modellvärden;M08
+08 N13;0.3603844;Tidigare modellvärden;M08
+08 M23;1.7980709;Tidigare modellvärden;M08
+08 W23;0.9748075;Tidigare modellvärden;M08
+08 24-Buk;4.6675857;Dräkt, buk och övriga uppskattningar;Tidigare bukdel används som viktmall
+08 S14;0.982915;Tidigare modellvärden;M08
+08 N14;0.3603844;Tidigare modellvärden;M08
+08 M24;1.7980709;Tidigare modellvärden;M08
+08 W24;0.9748075;Tidigare modellvärden;M08
+09 V-07-Sektor;12.959088998888888;Geometri och materialdensitet;M31 7075-T6
+09 V-08-Axel;6.557046809371943;Tidigare modellvärden;M31
+09 V-09-Lar;19.271359369715316;Geometri och materialdensitet;M39 Al
+09 V-13-Bussning0;0.33053757381336984;Tidigare modellvärden;M31
+09 V-13-Bussning1;0.33053757381336984;Tidigare modellvärden;M31
+09 V-14-Bricka0;0.08132738291720128;Tidigare modellvärden;M31
+09 V-14-Bricka1;0.08132738291720187;Tidigare modellvärden;M31
+09 V-15-Axelskruv0;1.8495340206628912;Tidigare modellvärden;M31
+09 V-15-Axelskruv1;1.8495340206628907;Tidigare modellvärden;M31
+09 H-07-Sektor;12.959088998888888;Geometri och materialdensitet;M31 7075-T6
+09 H-08-Axel;6.557046809371943;Tidigare modellvärden;M31
+09 H-09-Lar;19.271359369715316;Geometri och materialdensitet;M39 Al
+09 H-13-Bussning0;0.33053757381336984;Tidigare modellvärden;M31
+09 H-13-Bussning1;0.33053757381336984;Tidigare modellvärden;M31
+09 H-14-Bricka0;0.08132738291720128;Tidigare modellvärden;M31
+09 H-14-Bricka1;0.08132738291720187;Tidigare modellvärden;M31
+09 H-15-Axelskruv0;1.8495340206628912;Tidigare modellvärden;M31
+09 H-15-Axelskruv1;1.8495340206628907;Tidigare modellvärden;M31
+13-Lar-V;6.2746394;Geometri och materialdensitet;PETG 1,27
+13-Lar-H;6.2747799;Geometri och materialdensitet;PETG 1,27
+El och kabel;100;Monteringsreserv och kablage;Massa och position antagna
+Förband och lim;60;Monteringsreserv och kablage;Massa och position antagna
+Monteringsreserv;50;Monteringsreserv och kablage;Massa och position antagna
+V-05-Fram;24.66954296583012;Geometri och materialdensitet;Volym vid 1.27 g/cm3
+H-05-Fram;24.66954296583012;Geometri och materialdensitet;Volym vid 1.27 g/cm3
+V-01-Lager;3.3121744614324924;Geometri och materialdensitet;Volym vid 1.27 g/cm3
+H-01-Lager;3.3121744614324924;Geometri och materialdensitet;Volym vid 1.27 g/cm3
+V-02-Axel;2.765763309237685;Geometri och materialdensitet;Volym vid 7.85 g/cm3
+H-02-Axel;2.765763309237685;Geometri och materialdensitet;Volym vid 7.85 g/cm3
+V-03-Vingfaste;1.0781424430647084;Geometri och materialdensitet;Volym vid 1.27 g/cm3
+H-03-Vingfaste;1.0781424430647084;Geometri och materialdensitet;Volym vid 1.27 g/cm3
+V-04-Arm;1.0294258332653725;Geometri och materialdensitet;Volym vid 1.27 g/cm3
+H-04-Arm;1.0294258332653725;Geometri och materialdensitet;Volym vid 1.27 g/cm3
+V-S0;0.5722783820842048;Geometri och materialdensitet;Volym vid 7.85 g/cm3
+H-S0;0.5722783820842048;Geometri och materialdensitet;Volym vid 7.85 g/cm3
+V-N0;0.23462395684712756;Geometri och materialdensitet;Volym vid 8.5 g/cm3
+H-N0;0.23462395684712756;Geometri och materialdensitet;Volym vid 8.5 g/cm3
+V-S1;0.5722783820842048;Geometri och materialdensitet;Volym vid 7.85 g/cm3
+H-S1;0.5722783820842048;Geometri och materialdensitet;Volym vid 7.85 g/cm3
+V-N1;0.23462395684712756;Geometri och materialdensitet;Volym vid 8.5 g/cm3
+H-N1;0.23462395684712756;Geometri och materialdensitet;Volym vid 8.5 g/cm3
+V-S2;0.5722783820842047;Geometri och materialdensitet;Volym vid 7.85 g/cm3
+H-S2;0.5722783820842047;Geometri och materialdensitet;Volym vid 7.85 g/cm3
+V-N2;0.2346239568471276;Geometri och materialdensitet;Volym vid 8.5 g/cm3
+H-N2;0.2346239568471276;Geometri och materialdensitet;Volym vid 8.5 g/cm3
+V-S3;0.5722783820842041;Geometri och materialdensitet;Volym vid 7.85 g/cm3
+H-S3;0.5722783820842041;Geometri och materialdensitet;Volym vid 7.85 g/cm3
+V-N3;0.2346239568471276;Geometri och materialdensitet;Volym vid 8.5 g/cm3
+H-N3;0.2346239568471276;Geometri och materialdensitet;Volym vid 8.5 g/cm3
+V mellanlager 35 g/m2;1.42937;Dräkt, buk och övriga uppskattningar;M16 tyg
+V pennor 35 g/m2;3.16168;Dräkt, buk och övriga uppskattningar;M16 tyg
+V skulderfjädrar 35 g/m2;0.83774;Dräkt, buk och övriga uppskattningar;M16 tyg
+V slagpennor 35 g/m2;1.09404;Dräkt, buk och övriga uppskattningar;M16 tyg
+V Stomme 45 g/m2 inkl 24 % tillägg;1.80987;Dräkt, buk och övriga uppskattningar;M16 tyg
+V täckfjädrar 35 g/m2;2.82001;Dräkt, buk och övriga uppskattningar;M16 tyg
+V Tråd, kantband och fästlapp;3.0;Dräkt, buk och övriga uppskattningar;M16 tyg
+H mellanlager 35 g/m2;1.50682;Dräkt, buk och övriga uppskattningar;M16 tyg
+H pennor 35 g/m2;3.07999;Dräkt, buk och övriga uppskattningar;M16 tyg
+H skulderfjädrar 35 g/m2;0.93925;Dräkt, buk och övriga uppskattningar;M16 tyg
+H slagpennor 35 g/m2;1.0702;Dräkt, buk och övriga uppskattningar;M16 tyg
+H Stomme 45 g/m2 inkl 24 % tillägg;1.80987;Dräkt, buk och övriga uppskattningar;M16 tyg
+H täckfjädrar 35 g/m2;2.91076;Dräkt, buk och övriga uppskattningar;M16 tyg
+H Tråd, kantband och fästlapp;3.0;Dräkt, buk och övriga uppskattningar;M16 tyg
+Bröstfjädrar;11.474030898346035;Dräkt, buk och övriga uppskattningar;Ytmodell 45 g/m2
+Lårfjädrar;1.9622281974638651;Dräkt, buk och övriga uppskattningar;Ytmodell 45 g/m2
+Kilformad stjärt;5.66;Dräkt, buk och övriga uppskattningar;Förlängd fjäderyta, uppskattning
+Stjärttäckare;4.2;Dräkt, buk och övriga uppskattningar;Förlängd täckare, uppskattning
+Mjuk hals;14;Dräkt, buk och övriga uppskattningar;Viktmål, läge antaget
+Hätta med ögon;12;Dräkt, buk och övriga uppskattningar;Viktmål, läge antaget
+Halsfästen;5;Dräkt, buk och övriga uppskattningar;Viktmål, läge antaget
+Stjärtstomme;27;Dräkt, buk och övriga uppskattningar;Stjärtstöd inkl. fäste, viktbudget
+Kantband och textilfästen;15;Dräkt, buk och övriga uppskattningar;Viktmål, läge antaget
+Skalle med näbb;75;Befintligt huvud och hals;140 g totalt enligt uppgift, fördelning antagen
+Stag och led;20;Befintligt huvud och hals;140 g totalt enligt uppgift, fördelning antagen
+Servon och bas;45;Befintligt huvud och hals;140 g totalt enligt uppgift, fördelning antagen
+12-Kil;10.52950085367383;Geometri och materialdensitet;PETG
+Svart undertyg;5;Dräkt, buk och övriga uppskattningar;5 g avsatt inklusive söm
+19 V-02-Sida;26.316883468112568;Geometri och materialdensitet;M37 PA12 måldensitet 1,05
+19 V-04-MG996R;55;Schabloner för köpdelar;case
+19 V-05-Nav;0.7990990185469886;Geometri och materialdensitet;M38 Al 2,70
+19 V-17-688ZZ;4.2;Schabloner för köpdelar;nut
+19 V-10-Plattskruv0;0.7942319030603215;Tidigare modellvärden;steel
+19 V-11-Mutter0;0.3586028783567498;Tidigare modellvärden;nut
+19 V-10-Plattskruv1;0.7942319030603215;Tidigare modellvärden;steel
+19 V-11-Mutter1;0.35860287835674975;Tidigare modellvärden;nut
+19 V-20-M3x14-0;1.1501631456982484;Tidigare modellvärden;steel
+19 V-21-M3-0;0.3586028783567496;Tidigare modellvärden;nut
+19 V-20-M3x14-1;1.1501631456982484;Tidigare modellvärden;steel
+19 V-21-M3-1;0.35860287835674964;Tidigare modellvärden;nut
+19 V-20-M3x14-2;1.1501631456982484;Tidigare modellvärden;steel
+19 V-21-M3-2;0.3586028783567496;Tidigare modellvärden;nut
+19 V-20-M3x14-3;1.1501631456982484;Tidigare modellvärden;steel
+19 V-21-M3-3;0.35860287835674964;Tidigare modellvärden;nut
+19 H-02-Sida;26.316883468112568;Geometri och materialdensitet;M37 PA12 måldensitet 1,05
+19 H-04-MG996R;55;Schabloner för köpdelar;case
+19 H-05-Nav;0.7990990185469886;Geometri och materialdensitet;M38 Al 2,70
+19 H-17-688ZZ;4.2;Schabloner för köpdelar;nut
+19 H-10-Plattskruv0;0.7942319030603217;Tidigare modellvärden;steel
+19 H-11-Mutter0;0.35860287835674975;Tidigare modellvärden;nut
+19 H-10-Plattskruv1;0.7942319030603213;Tidigare modellvärden;steel
+19 H-11-Mutter1;0.35860287835674964;Tidigare modellvärden;nut
+19 H-20-M3x14-0;1.1501631456982486;Tidigare modellvärden;steel
+19 H-21-M3-0;0.3586028783567498;Tidigare modellvärden;nut
+19 H-20-M3x14-1;1.1501631456982486;Tidigare modellvärden;steel
+19 H-21-M3-1;0.3586028783567498;Tidigare modellvärden;nut
+19 H-20-M3x14-2;1.1501631456982486;Tidigare modellvärden;steel
+19 H-21-M3-2;0.3586028783567496;Tidigare modellvärden;nut
+19 H-20-M3x14-3;1.1501631456982486;Tidigare modellvärden;steel
+19 H-21-M3-3;0.35860287835674953;Tidigare modellvärden;nut
+E-10-Platta;72.70124808559324;Geometri och materialdensitet;Solid × 1.27
+E-V-03-Faste;8.908575421415097;Geometri och materialdensitet;Solid × 1.27
+E-H-03-Faste;8.908574444600557;Geometri och materialdensitet;Solid × 1.27
+E-Badd;5.980797151584597;Geometri och materialdensitet;Solid × 1.27
+E-List-V;0.4553658049057377;Geometri och materialdensitet;Solid × 1.27
+E-List-H;0.4553658049057377;Geometri och materialdensitet;Solid × 1.27
+E-Band-1;0.5581219668094407;Geometri och materialdensitet;Solid × 1.27
+E-Band-2;0.5581219668094407;Geometri och materialdensitet;Solid × 1.27
+E-Paket;180;Schabloner för köpdelar;Schablon
+E-Stolpe0;2.318059095236519;Geometri och materialdensitet;Solid × 1.27
+E-M3x60-0;3.651683513371802;Geometri och materialdensitet;Solid × 7.85
+E-M3-Mutter0;0.35864726713511774;Geometri och materialdensitet;Solid × 7.85
+E-Stolpe1;2.318059095236519;Geometri och materialdensitet;Solid × 1.27
+E-M3x60-1;3.651683513371802;Geometri och materialdensitet;Solid × 7.85
+E-M3-Mutter1;0.35864726713511774;Geometri och materialdensitet;Solid × 7.85
+E-Stolpe2;2.31805916880903;Geometri och materialdensitet;Solid × 1.27
+E-M3x60-2;3.6516842000293273;Geometri och materialdensitet;Solid × 7.85
+E-M3-Mutter2;0.3586470648852392;Geometri och materialdensitet;Solid × 7.85
+E-Stolpe3;2.31805916880903;Geometri och materialdensitet;Solid × 1.27
+E-M3x60-3;3.6516842000293273;Geometri och materialdensitet;Solid × 7.85
+E-M3-Mutter3;0.3586470648852392;Geometri och materialdensitet;Solid × 7.85
+E-32-Hylla;22.348285795426253;Geometri och materialdensitet;Solid × 1.27
+E-V-FR4;1.911028449905071;Geometri och materialdensitet;Solid × 1.85
+E-V-Hylsa0;0.11413680345102127;Geometri och materialdensitet;Solid × 1.27
+E-V-M2x14-0;0.5226486865277449;Geometri och materialdensitet;Solid × 7.85
+E-V-M2bricka0;0.1035435371328313;Geometri och materialdensitet;Solid × 7.85
+E-V-M2mutter0;0.13379897521400838;Geometri och materialdensitet;Solid × 7.85
+E-V-Hylsa1;0.11413679402156575;Geometri och materialdensitet;Solid × 1.27
+E-V-M2x14-1;0.5226486988542014;Geometri och materialdensitet;Solid × 7.85
+E-V-M2bricka1;0.1035435403765141;Geometri och materialdensitet;Solid × 7.85
+E-V-M2mutter1;0.13379897843549812;Geometri och materialdensitet;Solid × 7.85
+E-V-DRV8874;0.489730171505621;Geometri och materialdensitet;Solid × 1.85
+E-V-IC;0.04572008623506117;Geometri och materialdensitet;Solid × 1.27
+E-V-List0;0.1456814299778925;Geometri och materialdensitet;Solid × 1.27
+E-V-List1;0.1456813205820717;Geometri och materialdensitet;Solid × 1.27
+E-H-FR4;1.911028449905071;Geometri och materialdensitet;Solid × 1.85
+E-H-Hylsa0;0.11413680345102127;Geometri och materialdensitet;Solid × 1.27
+E-H-M2x14-0;0.5226486865277448;Geometri och materialdensitet;Solid × 7.85
+E-H-M2bricka0;0.1035435371328313;Geometri och materialdensitet;Solid × 7.85
+E-H-M2mutter0;0.1337989752140084;Geometri och materialdensitet;Solid × 7.85
+E-H-Hylsa1;0.11413679402156571;Geometri och materialdensitet;Solid × 1.27
+E-H-M2x14-1;0.5226486988542014;Geometri och materialdensitet;Solid × 7.85
+E-H-M2bricka1;0.1035435403765141;Geometri och materialdensitet;Solid × 7.85
+E-H-M2mutter1;0.1337989784354981;Geometri och materialdensitet;Solid × 7.85
+E-H-DRV8874;0.489730171505621;Geometri och materialdensitet;Solid × 1.85
+E-H-IC;0.04572008623506117;Geometri och materialdensitet;Solid × 1.27
+E-H-List0;0.1456813205820717;Geometri och materialdensitet;Solid × 1.27
+E-H-List1;0.1456814299778925;Geometri och materialdensitet;Solid × 1.27
+E-PCA-9685;10;Schabloner för köpdelar;Schablon
+E-PCA-Hylsa0;0.08466752399987804;Geometri och materialdensitet;Solid × 1.27
+E-PCA-Skruv0;0.47334068354523534;Geometri och materialdensitet;Solid × 7.85
+E-PCA-Mutter0;0.1337989995319517;Geometri och materialdensitet;Solid × 7.85
+E-PCA-Hylsa1;0.08466752638782096;Geometri och materialdensitet;Solid × 1.27
+E-PCA-Skruv1;0.47334073143405664;Geometri och materialdensitet;Solid × 7.85
+E-PCA-Mutter1;0.13379897836888316;Geometri och materialdensitet;Solid × 7.85
+E-PCA-Hylsa2;0.08466752665667232;Geometri och materialdensitet;Solid × 1.27
+E-PCA-Skruv2;0.47334069395983286;Geometri och materialdensitet;Solid × 7.85
+E-PCA-Mutter2;0.13379889493106545;Geometri och materialdensitet;Solid × 7.85
+E-PCA-Hylsa3;0.08466752904459937;Geometri och materialdensitet;Solid × 1.27
+E-PCA-Skruv3;0.4733407418492956;Geometri och materialdensitet;Solid × 7.85
+E-PCA-Mutter3;0.13379887376802546;Geometri och materialdensitet;Solid × 7.85
+E-PCA-Stift0;0.8455730585113466;Geometri och materialdensitet;Solid × 1.27
+E-PCA-Stift1;0.8455730969562921;Geometri och materialdensitet;Solid × 1.27
+E-PCA-Stift2;0.8455730771137396;Geometri och materialdensitet;Solid × 1.27
+E-PCA-Stift3;0.8455732358541604;Geometri och materialdensitet;Solid × 1.27
+E-PCA-I2C0;0.12562034074398282;Geometri och materialdensitet;Solid × 1.27
+E-PCA-I2C1;0.12562046685021086;Geometri och materialdensitet;Solid × 1.27
+E-PCA-Chip;0.1097284302063432;Geometri och materialdensitet;Solid × 1.27
+E-PCA-Plint;1.0472850243473013;Geometri och materialdensitet;Solid × 1.85
+E-PCA-Kondensator;0.7530248679713263;Geometri och materialdensitet;Solid × 1.27
+E-ESP-Hylslist0;1.1716754807262586;Geometri och materialdensitet;Solid × 1.27
+E-ESP-Stift0;0.32232683715820315;Geometri och materialdensitet;Solid × 1.27
+E-ESP-Hylslist1;1.171675040806412;Geometri och materialdensitet;Solid × 1.27
+E-ESP-Stift1;0.32232683715820315;Geometri och materialdensitet;Solid × 1.27
+E-ESP-32-S3;10;Schabloner för köpdelar;Schablon
+E-ESP-Antenn;0.21978121948242188;Geometri och materialdensitet;Solid × 1.85
+E-ESP-Radio;1.3729665248373855;Geometri och materialdensitet;Solid × 1.27
+E-ESP-USB0;0.25171058996565604;Geometri och materialdensitet;Solid × 1.27
+E-ESP-USB1;0.25171062114097564;Geometri och materialdensitet;Solid × 1.27
+E-ESP-Krets;0.08712162017822266;Geometri och materialdensitet;Solid × 1.27
+E-BEC-6V;24;Schabloner för köpdelar;Schablon
+E-BEC-6V-Band0;0.23640069042448886;Geometri och materialdensitet;Solid × 1.27
+E-BEC-6V-Band2;0.23640069042448886;Geometri och materialdensitet;Solid × 1.27
+E-Buck-5V;1.4055873415855642;Geometri och materialdensitet;Solid × 1.27
+E-Buck-FR4;5;Schabloner för köpdelar;Schablon
+E-Buck-L;0.5433993391371514;Geometri och materialdensitet;Solid × 1.27
+E-Buck-Fot;0.5120654882812501;Geometri och materialdensitet;Solid × 1.27
+E-Buck-5V-Band0;0.23087617298369295;Geometri och materialdensitet;Solid × 1.27
+E-Buck-5V-Band2;0.23087617298369295;Geometri och materialdensitet;Solid × 1.27
+E-Brytare;8;Schabloner för köpdelar;Schablon
+E-Brytare-Fot;0.5096025064844782;Geometri och materialdensitet;Solid × 1.27
+E-Sakring;9;Schabloner för köpdelar;Schablon
+E-Sakring-Fot;0.5400825064844783;Geometri och materialdensitet;Solid × 1.27
+E-33-IMU-Fot;2.813293981996228;Geometri och materialdensitet;Solid × 1.27
+E-ICM42688P;0.49161386672253066;Geometri och materialdensitet;Solid × 1.27
+E-IMU-Stift0;0.2294189752470996;Geometri och materialdensitet;Solid × 1.27
+E-IMU-Stift1;0.2294189752470996;Geometri och materialdensitet;Solid × 1.27
+E-IMU-chip;0.058875000000000004;Geometri och materialdensitet;Solid × 7.85
+K-V-52-Excenter;3.357579116792896;Geometri och materialdensitet;M38 Al 2,70
+K-V-53-Bricka;2.4451283171325895;Geometri och materialdensitet;Solid × 2.7
+K-V-18-Centrum;1.6415312488858824;Geometri och materialdensitet;M38 stål 7,85
+K-V-06-Drev;5.138521357847772;Geometri och materialdensitet;Solid × 2.7
+K-H-52-Excenter;3.357579116792896;Geometri och materialdensitet;M38 Al 2,70
+K-H-53-Bricka;2.4451283171325895;Geometri och materialdensitet;Solid × 2.7
+K-H-18-Centrum;1.6415312488858824;Geometri och materialdensitet;M38 stål 7,85
+K-H-06-Drev;5.138521357847772;Geometri och materialdensitet;Solid × 2.7
+R-Lock2;2.0090558628047632;Geometri och materialdensitet;Solid × 1.27
+R-MagnetA2;0.4239726060430985;Geometri och materialdensitet;Solid × 7.5
+R-MagnetB2;0.4239726060430985;Geometri och materialdensitet;Solid × 7.5
+R-Del-02;3.1203206391852727;Geometri och materialdensitet;Solid × 1.27
+R-Lock3;2.009055868281276;Geometri och materialdensitet;Solid × 1.27
+R-MagnetA3;0.4239726060430985;Geometri och materialdensitet;Solid × 7.5
+R-MagnetB3;0.4239726060430985;Geometri och materialdensitet;Solid × 7.5
+R-Del-03;3.1203206391852727;Geometri och materialdensitet;Solid × 1.27
+W-V-Skruv82.5;0.588052832997303;Geometri och materialdensitet;Solid × 7.85
+W-V-Mutter82.5;0.26547091957069935;Geometri och materialdensitet;Solid × 7.85
+W-V-Skruv106;0.5880529867789623;Geometri och materialdensitet;Solid × 7.85
+W-V-Mutter106;0.26547090478992325;Geometri och materialdensitet;Solid × 7.85
+W-V-Flansskruv0;0.33962337266597664;Geometri och materialdensitet;Solid × 7.85
+W-V-Flansskruv1;0.33962337266597664;Geometri och materialdensitet;Solid × 7.85
+W-V-Vagga;5.499461487189186;Geometri och materialdensitet;Solid × 1.27
+W-V-SG90-REF;9;Schabloner för köpdelar;Schablon
+W-V-Horn;1.7234028679527325;Geometri och materialdensitet;Solid × 7.85
+W-V-Stag;0.8918388319647493;Geometri och materialdensitet;Solid × 7.85
+W-V-Stagpinne;0.08581960904992228;Geometri och materialdensitet;Solid × 7.85
+W-H-Skruv82.5;0.588052832997303;Geometri och materialdensitet;Solid × 7.85
+W-H-Mutter82.5;0.26547091957069935;Geometri och materialdensitet;Solid × 7.85
+W-H-Skruv106;0.5880529867789623;Geometri och materialdensitet;Solid × 7.85
+W-H-Mutter106;0.26547090478992325;Geometri och materialdensitet;Solid × 7.85
+W-H-Flansskruv0;0.33962337266597664;Geometri och materialdensitet;Solid × 7.85
+W-H-Flansskruv1;0.33962337266597664;Geometri och materialdensitet;Solid × 7.85
+W-H-Vagga;5.499461487189186;Geometri och materialdensitet;Solid × 1.27
+W-H-SG90-REF;9;Schabloner för köpdelar;Schablon
+W-H-Horn;1.7234028679527322;Geometri och materialdensitet;Solid × 7.85
+W-H-Stag;0.8918388319647493;Geometri och materialdensitet;Solid × 7.85
+W-H-Stagpinne;0.0858196138633655;Geometri och materialdensitet;Solid × 7.85
+V-02-Lagerhus;40.716491343443394;Geometri och materialdensitet;M40 CAD × 2.7
+V-03-Falg;42.153692274356004;Geometri och materialdensitet;M40 CAD × 1.27
+V-04-Medbringare;30.961868052750567;Geometri och materialdensitet;M40 CAD × 2.7
+V-11-Motorhuvud0;0.7329705623429376;Geometri och materialdensitet;Solid × 7.85
+V-11-Motorhuvud1;0.7329705367514452;Geometri och materialdensitet;Solid × 7.85
+V-06-25D-REF;104;Schabloner för köpdelar;Schablon
+V-15-Motorhatt;13.05642319110108;Geometri och materialdensitet;M40 CAD × 1.27
+V-20-Sexkant;1.7382171457487703;Geometri och materialdensitet;Solid × 2.7
+V-22-M3x4;0.22187908239808776;Geometri och materialdensitet;Solid × 7.85
+V-25-Stag;5.9241974898766205;Geometri och materialdensitet;M39 PC
+V-27-Stagpinne;1.5158610542344273;Geometri och materialdensitet;M39 Stål
+V-28-Has;4.127082496014899;Geometri och materialdensitet;M39 Stål
+H-02-Lagerhus;40.716491343443394;Geometri och materialdensitet;M40 CAD × 2.7
+H-03-Falg;42.153692274356004;Geometri och materialdensitet;M40 CAD × 1.27
+H-04-Medbringare;30.961868052750567;Geometri och materialdensitet;M40 CAD × 2.7
+H-11-Motorhuvud0;0.7329705623429376;Geometri och materialdensitet;Solid × 7.85
+H-11-Motorhuvud1;0.7329705367514452;Geometri och materialdensitet;Solid × 7.85
+H-06-25D-REF;104;Schabloner för köpdelar;Schablon
+H-15-Motorhatt;13.05642319110108;Geometri och materialdensitet;M40 CAD × 1.27
+H-20-Sexkant;1.7382171457487703;Geometri och materialdensitet;Solid × 2.7
+H-22-M3x4;0.22187908239808776;Geometri och materialdensitet;Solid × 7.85
+H-25-Stag;5.9241974898766205;Geometri och materialdensitet;M39 PC
+H-27-Stagpinne;1.515861054234434;Geometri och materialdensitet;M39 Stål
+H-28-Has;4.1270824960149035;Geometri och materialdensitet;M39 Stål
+40-Rygglucka;32.98955631106575;Geometri och materialdensitet;Solid × 1.27
+41-Krage;21.14567001287965;Geometri och materialdensitet;Solid × 1.27
+42-Brost;37.01064793513976;Geometri och materialdensitet;Solid × 1.27
+43-Bak;15.466714197281203;Geometri och materialdensitet;Solid × 1.27
+V-55-Hylsa;8.451381827162981;Geometri och materialdensitet;M32
+H-55-Hylsa;8.451381827162981;Geometri och materialdensitet;M32
+V-56-Innershims;0.16976669935661565;Geometri och materialdensitet;M32
+H-56-Innershims;0.16976669935661565;Geometri och materialdensitet;M32
+V-57-Yttershims;0.24384368698239814;Geometri och materialdensitet;M32
+H-57-Yttershims;0.24384368698239814;Geometri och materialdensitet;M32
+L_08-Lager0-rot;9.9;Schabloner för köpdelar;M32 schablon 22 g
+R_08-Lager0-rot;9.9;Schabloner för köpdelar;M32 schablon 22 g
+L_08-Lager1-rot;9.9;Schabloner för köpdelar;M32 schablon 22 g
+R_08-Lager1-rot;9.9;Schabloner för köpdelar;M32 schablon 22 g
+V-63-Hallare;0.5575243903533194;Tidigare modellvärden;M35
+V-64-Ror;1.9120906488312388;Tidigare modellvärden;M35
+V Öglor och lim;0.5;Dräkt, buk och övriga uppskattningar;M35
+H-63-Hallare;0.5575243903533194;Tidigare modellvärden;M35
+H-64-Ror;1.9120906488312388;Tidigare modellvärden;M35
+H Öglor och lim;0.5;Dräkt, buk och övriga uppskattningar;M35
+V-65-Bussning;0.32504642819280744;Geometri och materialdensitet;M39 POM
+V-66-Hasbricka;0.19167382014573098;Geometri och materialdensitet;M39 Stål
+V-67-Haslas;0.3204310100329135;Geometri och materialdensitet;M39 Stål
+V-68-Stagbricka-A;0.021747123794964615;Geometri och materialdensitet;M39 POM
+V-68-Stagbricka-B;0.021747123794964615;Geometri och materialdensitet;M39 POM
+V-69-Staglas;0.09879891063716909;Geometri och materialdensitet;M39 Stål
+H-65-Bussning;0.32504642819280694;Geometri och materialdensitet;M39 POM
+H-66-Hasbricka;0.19167382014573098;Geometri och materialdensitet;M39 Stål
+H-67-Haslas;0.3204310100329135;Geometri och materialdensitet;M39 Stål
+H-68-Stagbricka-A;0.021747123794964577;Geometri och materialdensitet;M39 POM
+H-68-Stagbricka-B;0.021747123794964577;Geometri och materialdensitet;M39 POM
+H-69-Staglas;0.09879891063716909;Geometri och materialdensitet;M39 Stål

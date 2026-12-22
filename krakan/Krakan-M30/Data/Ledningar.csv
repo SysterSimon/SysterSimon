@@ -1,0 +1,20 @@
+Namn;Diameter mm;Typ;Längd mm;Min böjradie mm;Status
+Batteri;3.9;power;86.9;17.83;Geometriförslag
+Sakring;3.3;power;150.74;29.02;Geometriförslag
+BEC;3.1;power;42.88;15.36;Geometriförslag
+Buck;2.4;power;169.84;20.45;Geometriförslag
+IMU;1.9;signal;56.64;13.92;Geometriförslag
+Hals;2.4;signal;91.58;29.21;Geometriförslag
+PCA;2.0;signal;46.21;17.29;Geometriförslag
+Logik;2.1;signal;101.87;15.01;Geometriförslag
+Servo6V;2.8;power;114.56;21.43;Geometriförslag
+VingeV;2.0;signal;124.58;31.0;Geometriförslag
+HjulmatningV;2.4;power;148.04;10.19;Geometriförslag
+StyrningV;1.7;signal;90.29;13.33;Geometriförslag
+HoftV;2.2;signal;151.02;33.77;Geometriförslag
+HjulV;3.5;signal;304.0;16.59;Rörlig båge i referensläge
+VingeH;2.0;signal;140.5;34.13;Geometriförslag
+HjulmatningH;2.4;power;48.2;10.99;Geometriförslag
+StyrningH;1.7;signal;51.74;12.67;Geometriförslag
+HoftH;2.2;signal;193.72;11.84;Geometriförslag
+HjulH;3.5;signal;304.0;16.57;Rörlig båge i referensläge

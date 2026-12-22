@@ -1,0 +1,5 @@
+Material;Densitet;Krav sträckgräns MPa;Två axlar g;Total g;Marginal g;Kvot vid 75 procent;Kvot dubbel last
+Al 6061-T6;2.7;240;7.993;2385.744;14.256;1.338;0.669
+Al 7075-T6;2.81;430;8.318;2386.07;13.93;2.396;1.198
+Ti-6Al-4V;4.43;795;13.114;2390.865;9.135;4.422;2.211
+42CrMo4 +QT;7.85;750;23.238;2400.99;-0.99;4.154;2.077
